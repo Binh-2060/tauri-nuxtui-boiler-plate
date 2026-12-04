@@ -2,7 +2,7 @@
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "mytauri-app",
   "version": "0.1.0",
-  "identifier": "com.xaysanamanivong.mytauri-app",
+  "identifier": "com.binh2060.tauri-nuxtui",
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://localhost:3000",
